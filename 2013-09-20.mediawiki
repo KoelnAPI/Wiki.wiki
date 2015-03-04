@@ -1,0 +1,40 @@
+Dies ist die Seite zum [http://wahldatenhelfer.de/ Wahl.Daten.Helfer] Event in Köln, einem Wahldaten-Hack-Wochenende zur Bundestagswahl 2013.
+
+=== Projektideen ===
+* [[Projektideen für das Wahlokal Köln]]
+
+=== Wann / When ===
+
+Start: Freitag, 20. September 2013,  18 Uhr. Samstag und Sonntag wird gebaut.
+
+=== Wo / Where ===
+
+'''Cowoco Bottmühle''', An der Bottmühle 5, 50678 Köln
+
+=== Fragen & Antworten / Questions & Answers ===
+
+Hier Fragen klären (z.B. Aufzeichnung, Mitfahrgelegenheiten etc.).
+
+=== Agenda ===
+
+* Kickoff Hackathon "Wahl.Daten.Helfer"
+
+=== Teilnehmer / Participants ===
+
+Ich bin am Termin auf jeden Fall dabei!
+
+* Jan Kus
+* Tim Becker
+* Tatjana Lajendäcker
+* Marcel Belledin
+* Marian Steinbach
+* Philipp Weiser
+*...
+
+=== Echo ===
+
+Hier können Blogbeiträge etc. verlinkt werden.
+
+===  Feedback ===
+
+Was können wir besser machen, was läuft gut, was weniger gut?
