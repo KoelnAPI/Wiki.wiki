@@ -1,0 +1,68 @@
+Hier geht es um das dritte KölnAPI Treffen.
+
+=== Wann / When ===
+
+13. August 2013, 19 Uhr
+
+=== Wo / Where ===
+
+'''Cowoco Bottmühle''', An der Bottmühle 5, 50678 Köln
+
+=== Fragen & Antworten / Questions & Answers ===
+
+Hier Fragen klären (z.B. Aufzeichnung, Mitfahrgelegenheiten etc.).
+
+=== Agenda ===
+
+* '''Weitere Planung des Bundeshacks Events'''
+** der Hackathon zu Wahlen. Was muss vorbereitet werden, was brauchen wir?
+** App-Ideen
+*** Live-Daten zur Wahlbeteiligung (Auflösung: gesamte Stadt) anhand von repräsentativen Stimmbezirken
+*** Hashtag #jewaehlt zählen/verfolgen
+*** Wahllokal-Finder (mobil)
+*** Wettbewerb der Altersgruppen (oder anderer Gruppen) um die höchste Wahlbeteiligung
+** Benötigte Daten
+*** Strukturdaten auf Stimmbezirkebene (aktuell)
+*** historische Wahlbeteiligung, so weit zurück wie möglich
+* '''Daten auf github'''
+** Marian hat auf https://github.com/marians/datahub-cgn schon mal ein paar Datenquellen gespiegelt
+** Zusätzlich sind Scripte zum Download und zur Konvertierung hinterlegt
+** Das ganze ist ein proof of concept für einen Service, der Entwicklern die Nutzung bestimmter Datenquellen erleichtern könnte
+** Feedback und pull requests sind erwünscht
+** Wenn sich das Prinzip bewährt, können wir eine Github "Organisation" anlegen und viele Committer unterstützen, auch z.B. die Stadt Köln
+* '''Kartenanwendungen auf Basis von ESRI ArcGIS'''
+** Aktuelle ArcGIS Online Beispiele 
+***Kartenportal  „Stadt Köln“ (Demo!): http://esri-de-6.maps.arcgis.com/home/index.html 
+***App: Open Data Atlas Stadt Köln: http://ec2-54-228-222-13.eu-west-1.compute.amazonaws.com/AtlasKoeln/?t=1&m=1&x=6.991&y=50.994&l=11
+***App: Wahlergebnis 2009: http://tinyurl.com/qe45zqb
+***Alle Links können gerne weiter geteilt werden.
+**Infos für Entwickler
+***ArcGIS for Developers: https://developers.arcgis.com/en/ 
+***Video: ArcGIS: A Platform for Developers: http://video.arcgis.com/watch/2224/arcgis-a-platform-for-developers 
+***Esri on GitHub: http://esri.github.io/ 
+***Developer Subskriptionen für ArcGIS Online: http://www.esri.de/neuigkeiten/news/130809-neue-developer-subskriptionen-fuer-arcgis-online
+***ArcGIS Developer Blog: http://blogs.esri.com/esri/arcgis/category/developer/ 
+***Esri Vortrag auf dem letzten WhereCamp: http://wherecamp.de/
+***ArcGIS Online: http://www.arcgis.com/features/
+***für Feedback und Fragen: d.prangenberg@esri.de
+
+=== Teilnehmer / Participants ===
+
+Ich bin am Termin auf jeden Fall dabei!
+
+* Jan Kus
+* Dirk Blauhut
+* Reiner Gesellchen
+* Marian Steinbach
+* Philipp Weiser
+* Sabine Möwes
+* Dennis Prangenberg
+* ...
+
+=== Echo ===
+
+Hier können Blogbeiträge etc. verlinkt werden.
+
+===  Feedback ===
+
+Was können wir besser machen, was läuft gut, was weniger gut?
