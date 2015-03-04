@@ -1,0 +1,33 @@
+Hier geht es um das dritte KölnAPI Treffen.
+
+=== Wann / When ===
+
+03. September 2013,  20 Uhr
+
+=== Wo / Where ===
+
+'''Cowoco Bottmühle''', An der Bottmühle 5, 50678 Köln
+
+=== Fragen & Antworten / Questions & Answers ===
+
+Hier Fragen klären (z.B. Aufzeichnung, Mitfahrgelegenheiten etc.).
+
+=== Agenda ===
+
+* '''Vorstellung und weitere Planung von http://wahldatenhelfer.de'''
+* '''Geodaten von der Stadt: Was brauchen Nutzer?''' Koordinatensysteme, Projektionen, Datenformate. (Themenvorschlag von Marian)
+
+=== Teilnehmer / Participants ===
+
+Ich bin am Termin auf jeden Fall dabei!
+
+* Jan Kus
+* ...
+
+=== Echo ===
+
+Hier können Blogbeiträge etc. verlinkt werden.
+
+===  Feedback ===
+
+Was können wir besser machen, was läuft gut, was weniger gut?
